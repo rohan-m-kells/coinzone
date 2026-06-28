@@ -8,13 +8,13 @@ Simple swap page:
   then swapping the remaining tokens via a UniswapV2-compatible router.
 
 Notes:
-- Replace FEE_ADDRESS with your fee wallet.
+- FEE_ADDRESS is set to the requested address.
 - Replace UNISWAP_ROUTER_ADDRESS with the router for the network you're using.
 - This uses UniswapV2-style router functions (getAmountsOut, swapExactTokensForTokens).
 */
 
 const FEE_BPS = 200; // 2.00% (basis points)
-const FEE_ADDRESS = "0xFEE_ADDRESS_HERE_REPLACE_ME"; // <-- set your fee receiving address
+const FEE_ADDRESS = "0x28766525786B62d924d104328976966c74c30496"; // fee receiving address (updated)
 const UNISWAP_ROUTER_ADDRESS = "0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D"; // Uniswap V2 router (Ethereum mainnet)
 const DEADLINE_SECONDS = 60 * 10; // 10 minutes
 
